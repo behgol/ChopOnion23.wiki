@@ -1,0 +1,4 @@
+Welcome to our professional website!
+The primary features of Security Onion include network traffic capture and analysis, intrusion detection, log management, and security event correlation. It provides robust capabilities for network packet capture, analysis, and storage, allowing security analysts to inspect network traffic and identify potential security incidents. The system includes multiple IDS engines that can detect various types of network-based attacks and intrusions, and it provides a centralized management console for the configuration and monitoring of these engines.
+
+Security Onion also includes log management features that enable the collection, storage, and analysis of logs from various sources such as firewalls, servers, and endpoints. It supports log normalization, enrichment, and correlation, allowing security analysts to identify patterns and anomalies in log data to detect potential security incidents.
