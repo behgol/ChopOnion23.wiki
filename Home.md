@@ -1,0 +1,4 @@
+Welcome to the ChopOnion23 wiki!
+Security Onion is an open-source network security monitoring and intrusion detection system (IDS) that is used for threat detection, incident response, and security analysis. It is a Linux-based distribution that provides a comprehensive suite of tools for monitoring, analyzing, and securing network traffic.
+
+Security Onion is designed to be used as a network security monitoring platform, providing visibility into network traffic and detecting potential security threats in real-time. It integrates various open-source tools such as Suricata, Zeek (formerly known as Bro), Snort, OSSEC, and others to provide a multi-layered approach to network security monitoring.
